@@ -1,0 +1,29 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 验证产物（保留目录）
+artifacts/*
+!artifacts/.gitkeep
+
+# 交接包是只读输入，不作为仓库内容
+Yanqiao_v0.3_handoff/
